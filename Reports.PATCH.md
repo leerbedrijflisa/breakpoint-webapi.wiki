@@ -1,7 +1,7 @@
 Reports PATCH
 ================
 
-`PATCH /reports/{id}/{username}/`
+`PATCH /reports/{id}/`
 
 Request
 -------

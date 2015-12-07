@@ -1,7 +1,7 @@
 Reports GET list
 ====================
 
-`GET /reports/{organizationSlug}/{projectSlug}/{username}/`
+`GET /reports/{organizationSlug}/{projectSlug}/`
 
 Response
 --------

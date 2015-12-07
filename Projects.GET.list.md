@@ -1,7 +1,7 @@
 Projects GET list
 ====================
 
-`GET /projects/{organizationSlug}/{username}/`
+`GET /projects/{organizationSlug}/`
 
 Response
 --------

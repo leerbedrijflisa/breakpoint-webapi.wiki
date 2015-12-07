@@ -1,7 +1,7 @@
 Projects POST
 ================
 
-`POST /projects/{userName}/`
+`POST /projects/`
 
 Request
 -------
