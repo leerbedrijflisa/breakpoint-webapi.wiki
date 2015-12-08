@@ -26,7 +26,7 @@ Field     			| Description															            							  | ???	     | Allow
     "Name": "Web Site",
     "Organization": "contoso",
     "ProjectManager": "bill",
-    "Version": "1",
+    "Version": [],
     "Groups": [
         {
             "Level": 0,
