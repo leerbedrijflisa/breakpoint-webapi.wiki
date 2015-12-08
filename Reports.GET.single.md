@@ -27,6 +27,7 @@ Field     									| Description
 
 ###Example
 ```JSON
+{
     "Title": "Home page missing",
     "Number": "351",
     "Project": "web_site",
@@ -35,9 +36,9 @@ Field     									| Description
     "Expectation": "The home page opens",
     "WhatHappened": "The 404 page opens",
     "Reporter": "Bill",
-    "Reported": "2015-12-02T14:05:05.6629160"
+    "Reported": "2015-12-02T14:05:05.6629160",
     "Status": "Open",
-    "Priority": 0
+    "Priority": 0,
     "Version": "1",
     "AssignedTo": {
         "Type": "group",
@@ -48,6 +49,7 @@ Field     									| Description
         "Mozilla Firefox",
         "Google Chrome"
     ]
+}
 ```
 
 Availability
