@@ -8,8 +8,6 @@ Request
 Field     			| Description															            | ???	   | Allowed values
 --------------------|-----------------------------------------------------------------------------------|----------|---------------
 `Title` 		    | The bug report title.                                                             | Required | text
-`Project` 		    | The project the bug report is in, as URL slug.                                    | Required | text
-`Organization` 		| The organization the project is in, as URL slug.                                  | Required | text
 `StepByStep` 		| The instructions to reproduce the bug.				                            | Required | text
 `Expectation` 		| The expectation of what happened after reproduction.                              | Required | text
 `WhatHappened` 		| What actually happened after reproduction.		                                | Required | text
@@ -43,8 +41,6 @@ The 'Type' field of AssignedTo is either 'group' or 'person'. A person is a proj
 ```JSON
 {
     "Title": "Home page missing",
-    "Project": "web_site",
-    "Organization": "contoso",
     "StepByStep": "Open the home page",
     "Expectation": "The home page opens",
     "WhatHappened": "The 404 page opens",
