@@ -1,7 +1,7 @@
 Organizations GET list
 ======================
 
-`GET organizations/`
+`GET /organizations/`
 
 Response
 --------

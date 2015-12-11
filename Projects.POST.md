@@ -1,14 +1,13 @@
 Projects POST
 ================
 
-`POST /projects/`
+`POST /projects/{organizationSlug}`
 
 Request
 -------
 Field     			| Description															            							  | ???	     | Allowed values
 --------------------|-----------------------------------------------------------------------------------------------------------------|----------|---------------
 `Name` 		    	| The project title.                                                            								  | Required | text
-`Organization` 		| The organization the project belongs to.                                          							  | Required | text
 `ProjectManager`	| The username of the project manager.                                               							  | Required | text
 `Version` 		    | The current version of the project.                                                							  | Required | text
 `Groups` 		    | The groups project members can belong to.                                     								  | Required | text
