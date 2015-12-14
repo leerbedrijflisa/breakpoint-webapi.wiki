@@ -1,7 +1,7 @@
 Projects PATCH
 ================
 
-`PATCH /projects/{id}/`
+`PATCH /projects/{organizationSlug}/{projectSlug}/`
 
 Request
 -------

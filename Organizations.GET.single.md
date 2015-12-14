@@ -1,7 +1,7 @@
 Organizations GET single
 ======================
 
-`GET organizations/get/{organizationSlug}/`
+`GET organizations/{organizationSlug}/`
 
 Response
 --------

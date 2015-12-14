@@ -1,7 +1,7 @@
 Reports DELETE
 ================
 
-`DELETE /projects/{id}/`
+`DELETE /projects/{organizationSlug}/{project}//`
 
 Availability
 ------------

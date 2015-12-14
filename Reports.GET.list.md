@@ -3,6 +3,10 @@ Reports GET list
 
 `GET /reports/{organizationSlug}/{projectSlug}/`
 
+`GET /reports/{organizationSlug}/{projectSlug}/{filter?}/{value?}`
+
+`GET /reports/{organizationSlug}/{projectSlug}/{filter?}/{value?}?reported=x`
+
 Response
 --------
 
