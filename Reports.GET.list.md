@@ -5,7 +5,13 @@ Reports GET list
 
 `GET /reports/{organizationSlug}/{projectSlug}/{filter?}/{value?}`
 
-`GET /reports/{organizationSlug}/{projectSlug}/{filter?}/{value?}?reported=x`
+Filter
+------
+The following fields may contain a query string with the following fields.
+Field     									| Description
+--------------------------------------------|-------------------------------------------------------
+reported									| Today, Yesterday, X days ago, Last x days, monthname and monthnames with a year
+
 
 Response
 --------
@@ -80,6 +86,7 @@ Field     									| Description
 	}
 ]
 ```
+
 
 Availability
 ------------
