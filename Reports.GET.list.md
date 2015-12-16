@@ -8,7 +8,7 @@ Reports GET list
 Filter
 ------
 The following fields may contain a query string with the following fields.
-Field     									| Description
+Field     									| Values
 --------------------------------------------|-------------------------------------------------------
 reported									| Today, Yesterday, X days ago, Last x days, monthname and monthnames with a year
 
