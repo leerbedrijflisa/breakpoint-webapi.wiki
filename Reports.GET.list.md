@@ -3,19 +3,23 @@ Reports GET list
 
 `GET /reports/{organizationSlug}/{projectSlug}/`
 
-`GET /reports/{organizationSlug}/{projectSlug}/{filter?}/{value?}`
-
 Filter
 ------
-The following fields may contain a query string with the following fields.
-Field     									| Values
---------------------------------------------|-------------------------------------------------------
-reported									| Today, Yesterday, X days ago, Last x days, monthname and monthnames with a year
+Reports can be filtered using the query string. The following filters are supported. If additional values are specified, the filter values are limited to those.
 
+Certain filters also support multiple values. To filter on OR basis, use a ',' as value delimited. To filter on AND basis, use a '+' as delimiter.  
+
+Field     			     | Values                                                                           | Multiple 
+-------------------------|----------------------------------------------------------------------------------|---------
+title                    |                                                                                  | 
+reporter                 | 																					| 
+reported				 | Today, Yesterday, X days ago, Last x days, monthname and monthnames with a year. |
+version                  | 																					| OR
+member                   |																					| 
+group                    |																					| 
 
 Response
 --------
-
 Field     									| Description
 --------------------------------------------|----------------------------------------------------------------------------
 `Title`										| The bug report title.
