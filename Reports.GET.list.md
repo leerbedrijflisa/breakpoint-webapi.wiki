@@ -9,12 +9,7 @@ Reports can be filtered using the query string. The following filters are suppor
 
 If additional values are specified, the filter values are limited to those. Filtering on dates is limited to values past 01-01-1970.
 
-Certain filters also support multiple values. To filter on OR basis, use a ',' as value delimited. To filter on AND basis, use a '+' as delimiter.
-
-Field     									| Values
---------------------------------------------|-------------------------------------------------------
-reported									| Today, Yesterday, X days ago, Last X days, monthname, monthname with a year, a year
-
+Certain filters also support multiple values. To filter on OR basis, use a ',' as value delimited. To filter on AND basis, use a '+' as delimiter
 
 
 Field     			     | Values                                                                           | Multiple 
