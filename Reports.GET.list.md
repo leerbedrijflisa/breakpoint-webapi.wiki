@@ -5,9 +5,17 @@ Reports GET list
 
 Filter
 ------
-Reports can be filtered using the query string. The following filters are supported. If additional values are specified, the filter values are limited to those.
+Reports can be filtered using the query string. The following filters are supported. 
 
-Certain filters also support multiple values. To filter on OR basis, use a ',' as value delimited. To filter on AND basis, use a '+' as delimiter.  
+If additional values are specified, the filter values are limited to those. Filtering on dates is limited to values past 01-01-1970.
+
+Certain filters also support multiple values. To filter on OR basis, use a ',' as value delimited. To filter on AND basis, use a '+' as delimiter.
+
+Field     									| Values
+--------------------------------------------|-------------------------------------------------------
+reported									| Today, Yesterday, X days ago, Last X days, monthname, monthname with a year, a year
+
+
 
 Field     			     | Values                                                                           | Multiple 
 -------------------------|----------------------------------------------------------------------------------|---------
@@ -23,16 +31,16 @@ Response
 Field     									| Description
 --------------------------------------------|----------------------------------------------------------------------------
 `Title`										| The bug report title.
-`Number`								    | The identification number of the bug report
+`Number`								    | The identification number of the bug report.
 `Project`									| The project the bug report is in, as URL slug. 
 `Organization`								| The organization the project is in, as URL slug. 
 `StepByStep`								| The instructions to reproduce the bug.
 `Expectation`								| The expectation of what happened after reproduction.
 `WhatHappened`								| What actually happened after reproduction.
 `Reporter`									| The name of the person who reported the bug.
-`Reported`									| The date at which the bug was reported
-`Status`									| The status of solving the bug report
-`Priority`									| The priority to solve the bug report
+`Reported`									| The date at which the bug was reported.
+`Status`									| The status of solving the bug report.
+`Priority`									| The priority to solve the bug report.
 `Version`									| The application version the bug can be reproduced on.    
 `AssignedTo` 		                        | The group or person the bug report is assigned to.
 `AssignedTo.Type`                           | The type of what / who the bug report is assigned to. Either 'group' or 'person'.
