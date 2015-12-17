@@ -10,7 +10,9 @@ Filter
 The following fields may contain a query string with the following fields.
 Field     									| Values
 --------------------------------------------|-------------------------------------------------------
-reported									| Today, Yesterday, X days ago, Last x days, monthname and monthnames with a year
+reported									| Today, Yesterday, X days ago, Last X days, monthname, monthname with a year, a year
+
+X is the amount of days that you go back, you may go back as far as 01-01-1970.
 
 
 Response
@@ -19,16 +21,16 @@ Response
 Field     									| Description
 --------------------------------------------|----------------------------------------------------------------------------
 `Title`										| The bug report title.
-`Number`								    | The identification number of the bug report
+`Number`								    | The identification number of the bug report.
 `Project`									| The project the bug report is in, as URL slug. 
 `Organization`								| The organization the project is in, as URL slug. 
 `StepByStep`								| The instructions to reproduce the bug.
 `Expectation`								| The expectation of what happened after reproduction.
 `WhatHappened`								| What actually happened after reproduction.
 `Reporter`									| The name of the person who reported the bug.
-`Reported`									| The date at which the bug was reported
-`Status`									| The status of solving the bug report
-`Priority`									| The priority to solve the bug report
+`Reported`									| The date at which the bug was reported.
+`Status`									| The status of solving the bug report.
+`Priority`									| The priority to solve the bug report.
 `Version`									| The application version the bug can be reproduced on.    
 `AssignedTo` 		                        | The group or person the bug report is assigned to.
 `AssignedTo.Type`                           | The type of what / who the bug report is assigned to. Either 'group' or 'person'.
