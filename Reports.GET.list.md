@@ -20,6 +20,7 @@ reported				 | Today, Yesterday, X days ago, Last x days, monthname and monthnam
 version                  | 																					| OR
 member                   |																					| 
 group                    |																					| 
+priority 				 | immediately, beforerelease, nextrelease and whenever | OR
 
 Response
 --------
