@@ -29,10 +29,10 @@ Won't Fix (Approved)
 Closed
 
 #### Priority
-0 = Fix Immediately
-1 = Fix before next release
-2 = Fix in the next release
-3 = Fix whenever
+FixImmediately
+FixBeforeRelease
+FixNextRelease
+FixWhenever
 
 #### AssignedTo
 The 'Type' field of AssignedTo is either 'group' or 'person'. A person is a project member, a group is either 'developer', 'tester', or 'manager'

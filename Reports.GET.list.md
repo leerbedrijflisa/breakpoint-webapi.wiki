@@ -9,18 +9,17 @@ Reports can be filtered using the query string. The following filters are suppor
 
 If additional values are specified, the filter values are limited to those. Filtering on dates is limited to values past 01-01-1970.
 
-Certain filters also support multiple values. To filter on OR basis, use a ',' as value delimited. To filter on AND basis, use a '+' as delimiter
-
+Certain filters also support multiple values. To filter on OR basis, use a ',' as value delimited. To filter on AND basis, use a '+' as delimiter.
 
 Field     			     | Values                                                                           | Multiple 
 -------------------------|----------------------------------------------------------------------------------|---------
 title                    |                                                                                  | 
 reporter                 | 																					| 
 reported				 | Today, Yesterday, X days ago, Last x days, monthname and monthnames with a year. |
+priority 				 | immediately, beforerelease, nextrelease and whenever                             | OR
 version                  | 																					| OR
-member                   |																					| 
-group                    |																					| 
-priority 				 | immediately, beforerelease, nextrelease and whenever | OR
+status                   | open, fixed, wontFix, wontFixApproved, closed                                    | OR
+assignedTo               | Can be used to filter on either member or group name. Group names are: managers, developers, testers. Filtering on either 'member' or 'group' allows filtering on assignee type. | OR
 
 Response
 --------
@@ -57,7 +56,7 @@ Field     									| Description
 		"Reporter": "Bill",
 		"Reported": "2015-12-02T14:05:05.6629160"
 		"Status": "Open",
-		"Priority": 0
+		"Priority": "FixImmediately"
 		"Version": "1",
 		"AssignedTo": {
 			"Type": "group",
@@ -80,7 +79,7 @@ Field     									| Description
 		"Reporter": "Bill",
 		"Reported": "2015-12-02T14:25:07.6625250"
 		"Status": "Open",
-		"Priority": 0
+		"Priority": "FixBeforeRelease"
 		"Version": "1",
 		"AssignedTo": {
 			"Type": "group",
