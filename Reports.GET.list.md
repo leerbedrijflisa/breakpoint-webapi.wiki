@@ -9,7 +9,7 @@ Reports can be filtered using the query string. The following filters are suppor
 
 If additional values are specified, the filter values are limited to those. Filtering on dates is limited to values past 01-01-1970.
 
-Certain filters also support multiple values. To filter on OR basis, use a ',' as value delimited. To filter on AND basis, use a '+' as delimiter.
+Certain filters also support multiple values. To filter on OR basis, use a ',' as value delimiter. To filter on AND basis, use a '+' as delimiter.
 
 Field     			     | Values                                                                           | Multiple 
 -------------------------|----------------------------------------------------------------------------------|---------
@@ -19,7 +19,7 @@ reported				 | Today, Yesterday, X days ago, Last x days, monthname and monthnam
 priority 				 | immediately, beforerelease, nextrelease and whenever                             | OR
 version                  | 																					| OR
 status                   | open, fixed, wontFix, wontFixApproved, closed                                    | OR
-assignedTo               | Can be used to filter on either member or group name. Group names are: managers, developers, testers. Filtering on either 'member' or 'group' allows filtering on assignee type. | OR
+assignedTo               | Can be used to filter on either member or group name. Group names are: manager, developer, tester. Filtering on either 'member' or 'group' allows filtering on assignee type. | OR
 
 Response
 --------
