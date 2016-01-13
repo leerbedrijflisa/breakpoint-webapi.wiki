@@ -10,11 +10,10 @@ Field     			| Description
 --------------------|----------------------------------------------------------------------------
 `Slug`              | The project URL slug.
 `Name` 		    	| The project title.                                                            								  
-`Organization` 		| The organization the project belongs to.                                          							  
-`ProjectManager`	| The username of the project manager.                                               							  
-`Version` 		    | The current version of the project.                                                							  
+`Organization` 		| The organization the project belongs to.                                          							   
+`CurrentVersion` 	| The current version of the project.                                                							  
 `Groups` 		    | The groups project members can belong to.                                     								  
-`Group.Level` 		| The permission level of the group members. The higher the number, the higher the group stands in the hierarchy. 
+`Group.Level` 		| The permission level of the group members. The higher the number, the higher the group stands in the hierarchy.
 `Group.Name` 		| The name of the group.                                                   										  
 `Group.Disabled` 	| ---                                                         													  
 `Members` 		   	| The project members.                                                         									  
@@ -29,8 +28,7 @@ Field     			| Description
 		"Slug": "web_site"
 		"Name": "Web Site",
 		"Organization": "contoso",
-		"ProjectManager": "bill",
-		"Version": "1",
+		"CurrentVersion": "1",
 		"Groups": [
 			{
 				"Level": 0,
