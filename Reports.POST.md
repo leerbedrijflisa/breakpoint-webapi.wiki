@@ -18,7 +18,7 @@ Field     			| Description															            | ???	   | Allowed values
 `AssignedTo` 		| The group or person the bug report is assigned to.                                | Required | text
 `AssignedTo.Type` 	| The type of what / who the bug report is assigned to. Either 'group' or 'person'. | Required | text
 `AssignedTo.Value`	| The name of either the group or person the bug report is assigned to.	            | Required | text
-`Platform`   		| A list of all platforms the bug can be reproduced on.                             | Optional | text
+`Platforms`   		| A list of all platforms the bug can be reproduced on.                             | Optional | text
 
 ### Constrained Values
 #### Status
@@ -52,7 +52,7 @@ The 'Type' field of AssignedTo is either 'group' or 'person'. A person is a proj
         "Type": "group",
         "Value": "developer"
     },
-    "Platform": [
+    "Platforms": [
         "Internet Explorer 7",
         "Mozilla Firefox",
         "Google Chrome"
