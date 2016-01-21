@@ -14,7 +14,7 @@ Certain filters also support multiple values. To filter on OR basis, use a ',' a
 Field     			     | Values                                                                           | Multiple 
 -------------------------|----------------------------------------------------------------------------------|---------
 title                    |                                                                                  | 
-reporter                 | 																					| 
+reporter                 | 																					| OR
 reported				 | Today, Yesterday, X days ago, Last x days, monthname and monthnames with a year. |
 priority 				 | immediately, beforerelease, nextrelease and whenever                             | OR
 version                  | 																					| OR
