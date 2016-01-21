@@ -13,7 +13,6 @@ Field     			| Description															            							  | ???	     | Allow
 `Groups` 		    | The groups project members can belong to.                                     								  | Required | text
 `Group.Level` 		| The permission level of the group members. The higher the number, the higher the group stands in the hierarchy. | Required | text
 `Group.Name` 		| The name of the group.                                                   										  | Required | text
-`Group.Disabled` 	| ---                                                         													  | Required | text
 `Members` 		   	| The project members.                                                         									  | Required | text
 `Member.Role` 		| The project role of the member as defined in 'groups'                                                           | Required | text
 `Member.UserName` 	| The username of the project member                                                           					  | Required | text
@@ -25,24 +24,7 @@ Field     			| Description															            							  | ???	     | Allow
     "Name": "Web Site",
     "Organization": "contoso",
     "ProjectManager": "bill",
-    "Version": "1",
-    "Groups": [
-        {
-            "Level": 0,
-            "Name": "tester",
-            "Disabled": false
-        },
-        {
-            "Level": 1,
-            "Name": "developer",
-            "Disabled": false
-        },
-        {
-            "Level": 2,
-            "Name": "manager",
-            "Disabled": false
-        }
-    ],
+    "CurrentVersion": "1",
     "Members": [
         {
             "Role": "manager",
