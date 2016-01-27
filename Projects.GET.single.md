@@ -8,32 +8,32 @@ Response
 
 Field     			| Description
 --------------------|----------------------------------------------------------------------------
-`Slug`              | The project URL slug.
-`Name` 		    	| The project title.
-`Organization` 		| The organization the project belongs to.
-`CurrentVersion`	| The current version of the project.
-`Members` 		   	| The project members.
-`Member.Role` 		| The project role of the member.
-`Member.UserName` 	| The username of the project member.
-`Member.FullName` 	| The full name of the project member.
+`slug`              | The project URL slug.
+`name` 		    	| The project title.
+`organization` 		| The organization the project belongs to.
+`currentVersion`	| The current version of the project.
+`members` 		   	| The project members.
+`member.role` 		| The project role of the member.
+`member.userName` 	| The username of the project member.
+`member.fullName` 	| The full name of the project member.
 
 ###Example
 ```JSON
 {
-	"Slug": "web_site"
-	"Name": "Web Site",
-	"Organization": "contoso",
-	"CurrentVersion": "1",
-	"Members": [
+	"slug": "web_site"
+	"name": "Web Site",
+	"organization": "contoso",
+	"currentVersion": "1",
+	"members": [
 		{
-			"Role": "manager",
-			"UserName": "bill",
-			"FullName": "Bill Gates"
+			"role": "manager",
+			"userName": "bill",
+			"fullName": "Bill Gates"
 		},
 		{
-			"Role": "developer",
-			"UserName": "jake",
-			"FullName": "Jake Smith"
+			"role": "developer",
+			"userName": "jake",
+			"fullName": "Jake Smith"
 		},
 	]
 }

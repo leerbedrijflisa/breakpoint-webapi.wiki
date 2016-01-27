@@ -7,31 +7,31 @@ Request
 -------
 Field     			| Description															            							  | ???	     | Allowed values
 --------------------|-----------------------------------------------------------------------------------------------------------------|----------|---------------
-`Name` 		    	| The project title.                                                            								  | Required | text
-`ProjectManager`	| The username of the project manager.                                               							  | Required | text
-`CurrentVersion`    | The current version of the project.                                                							  | Required | text
-`Members` 		   	| The project members.                                                         									  | Required | text
-`Member.Role` 		| The project role of the member as defined in 'groups'                                                           | Required | text
-`Member.UserName` 	| The username of the project member                                                           					  | Required | text
-`Member.FullName` 	| The full name of the project member                                                         					  | Required | text
+`name` 		    	| The project title.                                                            								  | Required | text
+`projectManager`	| The username of the project manager.                                               							  | Required | text
+`currentVersion`    | The current version of the project.                                                							  | Required | text
+`members` 		   	| The project members.                                                         									  | Required | text
+`member.role` 		| The project role of the member as defined in 'groups'                                                           | Required | text
+`member.userName` 	| The username of the project member                                                           					  | Required | text
+`member.fullName` 	| The full name of the project member                                                         					  | Required | text
 
 ###Example
 ```JSON
 {
-    "Name": "Web Site",
-    "Organization": "contoso",
-    "ProjectManager": "bill",
-    "CurrentVersion": "1",
-    "Members": [
+    "name": "Web Site",
+    "organization": "contoso",
+    "projectManager": "bill",
+    "currentVersion": "1",
+    "members": [
         {
-            "Role": "manager",
-            "UserName": "bill",
-            "FullName": "Bill Gates"
+            "role": "manager",
+            "userName": "bill",
+            "fullName": "Bill Gates"
         },
 		{
-            "Role": "developer",
-            "UserName": "jake",
-            "FullName": "Jake Smith"
+            "role": "developer",
+            "userName": "jake",
+            "fullName": "Jake Smith"
         },
     ]
 }

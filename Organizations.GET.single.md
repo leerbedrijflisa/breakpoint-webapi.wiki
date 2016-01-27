@@ -8,21 +8,21 @@ Response
 
 Field     		| Description
 ----------------|----------------------------------------------------------------------------
-`Name` 		    | The name of the organization.
-`Slug` 		    | The URL slug of the organization.
-`Members` 		| A list of the organization members.
-`Platforms`     | A list of the platforms that are being developed on in the organization.
+`name` 		    | The name of the organization.
+`slug` 		    | The URL slug of the organization.
+`members` 		| A list of the organization members.
+`platforms`     | A list of the platforms that are being developed on in the organization.
 
 ###Example
 ```JSON
 {
-    "Name": "Contoso",
-    "Slug": "contoso",
-    "Members": [
+    "name": "Contoso",
+    "slug": "contoso",
+    "members": [
         "bill"
         "jake"
     ],
-    "Platforms": [
+    "platforms": [
         "Windows 10"
     ]
 }

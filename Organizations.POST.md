@@ -7,8 +7,8 @@ Request
 -------
 Field           | Description															            | ???	   | Allowed values
 ----------------|-----------------------------------------------------------------------------------|----------|---------------
-`Name` 		    | The name of the organization                                                      | Required | text
-`Members` 		| A list of the organization members                                                | Required | text
+`name` 		    | The name of the organization                                                      | Required | text
+`members` 		| A list of the organization members                                                | Required | text
 
 ###Example
 ```JSON

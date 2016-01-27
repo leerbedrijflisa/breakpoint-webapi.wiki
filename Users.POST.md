@@ -7,8 +7,8 @@ Request
 -------
 Field     			| Description															            | ???	   | Allowed values
 --------------------|-----------------------------------------------------------------------------------|----------|---------------
-`Username` 		    | The username to log in with                                                       | Required | text
-`FullName` 		    | The user's full name                                                              | Required | text
+`userName` 		    | The username to log in with                                                       | Required | text
+`fullName` 		    | The user's full name                                                              | Required | text
 
 ###Example
 ```JSON

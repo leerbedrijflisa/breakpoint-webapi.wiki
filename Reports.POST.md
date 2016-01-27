@@ -7,18 +7,18 @@ Request
 -------
 Field     			| Description															            | ???	   | Allowed values
 --------------------|-----------------------------------------------------------------------------------|----------|---------------
-`Title` 		    | The bug report title.                                                             | Required | text
-`StepByStep` 		| The instructions to reproduce the bug.				                            | Required | text
-`Expectation` 		| The expectation of what happened after reproduction.                              | Required | text
-`WhatHappened` 		| What actually happened after reproduction.		                                | Required | text
-`Reporter` 		    | The name of the person who reported the bug.				                        | Required | text
-`Status` 		    | The status of solving the bug report See section 'Constrained values' for details.| Required | text
-`Priority` 		    | The priority to solve the bug. See section 'Constrained values' for details.      | Required | number
-`Version` 		    | The application version the bug can be reproduced on.                             | Required | text
-`AssignedTo` 		| The group or person the bug report is assigned to.                                | Required | text
-`AssignedTo.Type` 	| The type of what / who the bug report is assigned to. Either 'group' or 'person'. | Required | text
-`AssignedTo.Value`	| The name of either the group or person the bug report is assigned to.	            | Required | text
-`Platforms`   		| A list of all platforms the bug can be reproduced on.                             | Optional | text
+`title` 		    | The bug report title.                                                             | Required | text
+`stepByStep` 		| The instructions to reproduce the bug.				                            | Required | text
+`expectation` 		| The expectation of what happened after reproduction.                              | Required | text
+`whatHappened` 		| What actually happened after reproduction.		                                | Required | text
+`reporter` 		    | The name of the person who reported the bug.				                        | Required | text
+`status` 		    | The status of solving the bug report See section 'Constrained values' for details.| Required | text
+`priority` 		    | The priority to solve the bug. See section 'Constrained values' for details.      | Required | number
+`version` 		    | The application version the bug can be reproduced on.                             | Required | text
+`assignedTo` 		| The group or person the bug report is assigned to.                                | Required | text
+`assignedTo.type` 	| The type of what / who the bug report is assigned to. Either 'group' or 'person'. | Required | text
+`assignedTo.value`	| The name of either the group or person the bug report is assigned to.	            | Required | text
+`platforms`   		| A list of all platforms the bug can be reproduced on.                             | Optional | text
 
 ### Constrained Values
 #### Status
@@ -49,8 +49,8 @@ The 'Type' field of AssignedTo is either 'group' or 'person'. A person is a proj
     "priority": 0
     "version": "1",
     "assignedTo": {
-        "Type": "group",
-        "Value": "developer"
+        "type": "group",
+        "value": "developer"
     },
     "platforms": [
         "Internet Explorer 7",

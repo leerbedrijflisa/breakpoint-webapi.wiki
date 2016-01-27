@@ -7,16 +7,16 @@ Request
 -------
 Field     			| Description															            							  | ???	     | Allowed values
 --------------------|-----------------------------------------------------------------------------------------------------------------|----------|---------------
-`Action` 		   	| Patch action, either replace, add or remove                                      								  | Required | text
-`Field` 			| The property to patch							                                     							  | Required | text
-`Value`				| The value to set or add to the property                                             							  | Required | text
+`action` 		   	| Patch action, either replace, add or remove                                      								  | Required | text
+`field` 			| The property to patch							                                     							  | Required | text
+`value`				| The value to set or add to the property                                             							  | Required | text
 
 ###Example
 ```JSON
 {
-	"action": "Replace",
-	"field": "Status",
-	"value": "Fixed"
+	"action": "replace",
+	"field": "status",
+	"value": "fixed"
 }
 ```
 
