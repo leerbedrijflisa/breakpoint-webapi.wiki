@@ -1,4 +1,4 @@
-Reports DELETE
+Projects DELETE
 ================
 
 `DELETE /projects/{organizationSlug}/{project}//`
