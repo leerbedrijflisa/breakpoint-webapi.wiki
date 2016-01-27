@@ -22,17 +22,17 @@ Field     			| Description															            | ???	   | Allowed values
 
 ### Constrained Values
 #### Status
-Open
-Fixed
-Won't Fix
-Won't Fix (Approved)
-Closed
+open
+fixed
+wontFix
+wontFixApproved
+closed
 
 #### Priority
-FixImmediately
-FixBeforeRelease
-FixNextRelease
-FixWhenever
+immediately
+beforerelease
+nextrelease
+whenever
 
 #### AssignedTo
 The 'Type' field of AssignedTo is either 'group' or 'person'. A person is a project member, a group is either 'developer', 'tester', or 'manager'
@@ -45,8 +45,8 @@ The 'Type' field of AssignedTo is either 'group' or 'person'. A person is a proj
     "expectation": "The home page opens",
     "whatHappened": "The 404 page opens",
     "reporter": "Bill",
-    "status": "Open",
-    "priority": 0
+    "status": "open",
+    "priority": "immediately"
     "version": "1",
     "assignedTo": {
         "type": "group",
