@@ -12,7 +12,7 @@ Field      | Description				  | ???	     | Allowed values
 ###Example
 ```JSON
 {
-    "Username": "bill"
+    "userName": "bill"
 }
 ```
 

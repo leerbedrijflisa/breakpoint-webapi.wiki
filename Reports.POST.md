@@ -40,19 +40,19 @@ The 'Type' field of AssignedTo is either 'group' or 'person'. A person is a proj
 ###Example
 ```JSON
 {
-    "Title": "Home page missing",
-    "StepByStep": "Open the home page",
-    "Expectation": "The home page opens",
-    "WhatHappened": "The 404 page opens",
-    "Reporter": "Bill",
-    "Status": "Open",
-    "Priority": 0
-    "Version": "1",
-    "AssignedTo": {
+    "title": "Home page missing",
+    "stepByStep": "Open the home page",
+    "expectation": "The home page opens",
+    "whatHappened": "The 404 page opens",
+    "reporter": "Bill",
+    "status": "Open",
+    "priority": 0
+    "version": "1",
+    "assignedTo": {
         "Type": "group",
         "Value": "developer"
     },
-    "Platforms": [
+    "platforms": [
         "Internet Explorer 7",
         "Mozilla Firefox",
         "Google Chrome"

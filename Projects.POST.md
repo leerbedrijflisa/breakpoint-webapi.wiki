@@ -10,9 +10,6 @@ Field     			| Description															            							  | ???	     | Allow
 `Name` 		    	| The project title.                                                            								  | Required | text
 `ProjectManager`	| The username of the project manager.                                               							  | Required | text
 `CurrentVersion`    | The current version of the project.                                                							  | Required | text
-`Groups` 		    | The groups project members can belong to.                                     								  | Required | text
-`Group.Level` 		| The permission level of the group members. The higher the number, the higher the group stands in the hierarchy. | Required | text
-`Group.Name` 		| The name of the group.                                                   										  | Required | text
 `Members` 		   	| The project members.                                                         									  | Required | text
 `Member.Role` 		| The project role of the member as defined in 'groups'                                                           | Required | text
 `Member.UserName` 	| The username of the project member                                                           					  | Required | text

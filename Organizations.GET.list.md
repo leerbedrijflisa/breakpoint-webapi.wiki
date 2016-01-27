@@ -17,13 +17,13 @@ Field     		| Description
 ```JSON
 [
 	{
-		"Name": "Contoso",
-		"Slug": "contoso",
-		"Members": [
+		"name": "Contoso",
+		"slug": "contoso",
+		"members": [
 			"bill"
 			"jake"
 		],
-		"Projects": [
+		"projects": [
 			"web-site"
 		]
 	}

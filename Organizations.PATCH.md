@@ -14,9 +14,9 @@ Field     			| Description															            							  | ???	     | Allow
 ###Example
 ```JSON
 {
-	"Action": "Replace",
-	"Field": "Title",
-	"Value": "Microsoft"
+	"action": "Replace",
+	"field": "Title",
+	"value": "Microsoft"
 }
 ```
 

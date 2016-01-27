@@ -13,8 +13,8 @@ Field           | Description															            | ???	   | Allowed value
 ###Example
 ```JSON
 {
-    "Name": "Contoso",
-    "Members": [
+    "name": "Contoso",
+    "members": [
         "rikpro",
         "jake"
     ]
