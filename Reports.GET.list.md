@@ -14,7 +14,7 @@ Certain filters also support multiple values. To filter on OR basis, use a ',' a
 Field     			     | Values                                                                           | Multiple 
 -------------------------|----------------------------------------------------------------------------------|---------
 title                    |                                                                                  | 
-reporter                 | 																					| 
+reporter                 | 																					| OR
 reported				 | Today, Yesterday, X days ago, Last x days, monthname and monthnames with a year. |
 priority 				 | immediately, beforerelease, nextrelease and whenever                             | OR
 version                  | 																					| OR
@@ -40,7 +40,7 @@ Field     									| Description
 `AssignedTo` 		                        | The group or person the bug report is assigned to.
 `AssignedTo.Type`                           | The type of what / who the bug report is assigned to. Either 'group' or 'person'.
 `AssignedTo.Value`	                        | The name of either the group or person the bug report is assigned to.
-`Platform`									| A list of all platforms the bug can be reproduced on.
+`Platforms`									| A list of all platforms the bug can be reproduced on.
 
 ###Example
 ```JSON
@@ -62,7 +62,7 @@ Field     									| Description
 			"Type": "group",
 			"Value": "developer"
 		},
-		"Platform": [
+		"Platforms": [
 			"Internet Explorer 7",
 			"Mozilla Firefox",
 			"Google Chrome"

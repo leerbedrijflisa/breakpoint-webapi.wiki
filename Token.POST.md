@@ -5,9 +5,9 @@ Token POST
 
 Request
 -------
-Field     			 | Description															            | ???	   | Allowed values
---------------------|-----------------------------------------------------------------------------------|----------|---------------
-`Username` 		    | The username to log in with                                                         | Required | text
+Field      | Description				  | ???	     | Allowed values
+-----------|------------------------------|----------|---------------
+`Username` | The username to log in with. | Required | text
 
 ###Example
 ```JSON
@@ -18,11 +18,11 @@ Field     			 | Description															            | ???	   | Allowed values
 
 Response
 --------
-Field     			    | Description															                  | ???	    | Allowed values
---------------------|-----------------------------------------------------------|----------|---------------
-`user` 		          | The username to log in with                                    | Required | text
-`token` 		        | The JWT. [More information](http://jwt.io/introduction/). | Required | text
-`tokenExpires` 		  | The username to log in with                                    | Required | text
+Field     	   | Description											   | ???	  | Allowed values
+---------------|-----------------------------------------------------------|----------|---------------
+`user` 		   | The username to log in with                               | Required | text
+`token` 	   | The JWT. [More information](http://jwt.io/introduction/). | Required | text
+`tokenExpires` | The username to log in with                               | Required | text
 
 ###Example
 ```JSON
