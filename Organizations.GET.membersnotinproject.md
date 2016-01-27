@@ -1,4 +1,4 @@
-Organizations GET single
+Organizations GET members not in project
 ======================
 
 `GET organizations/members/new/{organizationSlug}/{projectSlug}`
