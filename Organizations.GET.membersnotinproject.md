@@ -8,10 +8,7 @@ Response
 
 Field     		| Description
 ----------------|----------------------------------------------------------------------------
-`Name` 		    | The name of the organization.
-`Slug` 		    | The URL slug of the organization.
-`Members` 		| A list of the organization members.
-`Projects` 		| A list of the projects ran by the organization.
+         	    | The usernames of the users not yet added to the organization.
 
 ###Example
 ```JSON
