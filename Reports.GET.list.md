@@ -2,6 +2,9 @@ Reports GET list
 ====================
 
 `GET /reports/{organizationSlug}/{projectSlug}/`
+`GET /reports/{organizationSlug}/{projectSlug}/?priority=immediately`
+`GET /reports/{organizationSlug}/{projectSlug}/?priority=immediately,beforerelease`
+`GET /reports/{organizationSlug}/{projectSlug}/?priority=immediately&version=1`
 
 Filter
 ------
