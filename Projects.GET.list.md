@@ -11,10 +11,10 @@ Field     			| Description
 `Slug`              | The project URL slug.
 `Name` 		    	| The project title.
 `Organization` 		| The organization the project belongs to.
-`CurrentVersion` 	| The current version of the project.                                               													  
-`Members` 		   	| The project members.                                                         									  
+`CurrentVersion` 	| The current version of the project.
+`Members` 		   	| The project members.
 `Member.Role` 		| The project role of the member.
-`Member.UserName` 	| The username of the project member.                                                           					  
+`Member.UserName` 	| The username of the project member.
 `Member.FullName` 	| The full name of the project member.
 
 ###Example
