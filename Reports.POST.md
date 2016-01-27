@@ -11,31 +11,14 @@ Field     			| Description															            | ???	   | Allowed values
 `stepByStep` 		| The instructions to reproduce the bug.				                            | Required | text
 `expectation` 		| The expectation of what happened after reproduction.                              | Required | text
 `whatHappened` 		| What actually happened after reproduction.		                                | Required | text
-`reporter` 		    | The name of the person who reported the bug.				                        | Required | text
-`status` 		    | The status of solving the bug report See section 'Constrained values' for details.| Required | text
-`priority` 		    | The priority to solve the bug. See section 'Constrained values' for details.      | Required | number
+`reporter` 		    | The name of the person who reported the bug.				                        | Required | text (project member)
+`status` 		    | The status of solving the bug report.                                             | Required | text (open, fixed, wontFix, wontFixApproved, closed)
+`priority` 		    | The priority to solve the bug.                                                    | Required | text (immediately, beforerelease, nextrelease, whenever)
 `version` 		    | The application version the bug can be reproduced on.                             | Required | text
-`assignedTo` 		| The group or person the bug report is assigned to.                                | Required | text
-`assignedTo.type` 	| The type of what / who the bug report is assigned to. Either 'group' or 'person'. | Required | text
-`assignedTo.value`	| The name of either the group or person the bug report is assigned to.	            | Required | text
+`assignedTo` 		| The group or person the bug report is assigned to.                                | Required | object
+`assignedTo.type` 	| The type of what / who the bug report is assigned to.                             | Required | text (group, person)
+`assignedTo.value`	| The name of either the group or person the bug report is assigned to.	            | Required | text (when assignedTo.type is group, developer, manager, tester. Else, a project member)
 `platforms`   		| A list of all platforms the bug can be reproduced on.                             | Optional | text
-
-### Constrained Values
-#### Status
-open
-fixed
-wontFix
-wontFixApproved
-closed
-
-#### Priority
-immediately
-beforerelease
-nextrelease
-whenever
-
-#### AssignedTo
-The 'Type' field of AssignedTo is either 'group' or 'person'. A person is a project member, a group is either 'developer', 'tester', or 'manager'
 
 ###Example
 ```JSON
