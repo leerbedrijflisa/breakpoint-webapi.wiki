@@ -54,9 +54,9 @@ Field     									| Description
 		"Expectation": "The home page opens",
 		"WhatHappened": "The 404 page opens",
 		"Reporter": "Bill",
-		"Reported": "2015-12-02T14:05:05.6629160"
+		"Reported": "2015-12-02T14:05:05.6629160",
 		"Status": "Open",
-		"Priority": "FixImmediately"
+		"Priority": "FixImmediately",
 		"Version": "1",
 		"AssignedTo": {
 			"Type": "group",
