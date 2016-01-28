@@ -77,9 +77,9 @@ Field     									| Description
 		"Expectation": "You get all matching values listed",
 		"WhatHappened": "All non-matching values are listed",
 		"Reporter": "Bill",
-		"Reported": "2015-12-02T14:25:07.6625250"
+		"Reported": "2015-12-02T14:25:07.6625250",
 		"Status": "Open",
-		"Priority": "FixBeforeRelease"
+		"Priority": "FixBeforeRelease",
 		"Version": "1",
 		"AssignedTo": {
 			"Type": "group",
