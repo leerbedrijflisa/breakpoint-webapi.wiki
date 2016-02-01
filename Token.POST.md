@@ -18,11 +18,11 @@ Field      | Description				  | ???	     | Allowed values
 
 Response
 --------
-Field     	   | Description											   | ???	  | Allowed values
----------------|-----------------------------------------------------------|----------|---------------
-`user` 		   | The username to log in with                               | Required | text
-`token` 	   | The JWT. [More information](http://jwt.io/introduction/). | Required | text
-`tokenExpires` | The username to log in with                               | Required | text
+Field     	   | Description
+---------------|-----------------------------------------------------------
+`user` 		   | The username to log in with.
+`token` 	   | The JWT. [More information](http://jwt.io/introduction/).
+`tokenExpires` | The UTC time the token expires.
 
 ###Example
 ```JSON
