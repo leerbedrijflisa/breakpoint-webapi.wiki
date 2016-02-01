@@ -8,7 +8,6 @@ Request
 Field     			| Description											  | Required/Unrequired | Allowed values
 --------------------|---------------------------------------------------------|---------------------|---------------
 `name` 		    	| The project title.                                      | Required 			| text
-`projectManager`	| The username of the project manager.                    | Required 			| text
 `currentVersion`    | The current version of the project.                     | Required 			| text
 `members` 		   	| The project members.                                    | Required 			| text
 `member.role` 		| The project role of the member as defined in 'groups'   | Required 			| manager, developer, tester
@@ -20,7 +19,6 @@ Field     			| Description											  | Required/Unrequired | Allowed values
 {
     "name": "Web Site",
     "organization": "contoso",
-    "projectManager": "bill",
     "currentVersion": "1",
     "members": [
         {
