@@ -5,15 +5,15 @@ Projects POST
 
 Request
 -------
-Field     			| Description															            							  | ???	     | Allowed values
---------------------|-----------------------------------------------------------------------------------------------------------------|----------|---------------
-`name` 		    	| The project title.                                                            								  | Required | text
-`projectManager`	| The username of the project manager.                                               							  | Required | text
-`currentVersion`    | The current version of the project.                                                							  | Required | text
-`members` 		   	| The project members.                                                         									  | Required | text
-`member.role` 		| The project role of the member as defined in 'groups'                                                           | Required | text
-`member.userName` 	| The username of the project member                                                           					  | Required | text
-`member.fullName` 	| The full name of the project member                                                         					  | Required | text
+Field     			| Description											  | Required/Unrequired | Allowed values
+--------------------|---------------------------------------------------------|---------------------|---------------
+`name` 		    	| The project title.                                      | Required 			| text
+`projectManager`	| The username of the project manager.                    | Required 			| text
+`currentVersion`    | The current version of the project.                     | Required 			| text
+`members` 		   	| The project members.                                    | Required 			| text
+`member.role` 		| The project role of the member as defined in 'groups'   | Required 			| manager, developer, tester
+`member.userName` 	| The username of the project member                      | Required 			| text
+`member.fullName` 	| The full name of the project member                     | Required 			| text
 
 ###Example
 ```JSON
@@ -42,4 +42,4 @@ Availability
 
 **Version**
 
-1.0.0 or higher
+1.0.0-alpha-5 or higher
