@@ -37,8 +37,8 @@ Field     									| Description
     "whatHappened": "The 404 page opens",
     "reporter": "Bill",
     "reported": "2015-12-02T14:05:05.6629160",
-    "status": "Open",
-    "priority": 0,
+    "status": "open",
+    "priority": "immediately",
     "version": "1",
     "assignedTo": {
         "type": "group",

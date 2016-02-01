@@ -58,8 +58,8 @@ Field     									| Description
 		"whatHappened": "The 404 page opens",
 		"reporter": "Bill",
 		"reported": "2015-12-02T14:05:05.6629160"
-		"status": "Open",
-		"priority": "FixImmediately"
+		"status": "open",
+		"priority": "immediately"
 		"version": "1",
 		"assignedTo": {
 			"type": "group",
@@ -81,8 +81,8 @@ Field     									| Description
 		"whatHappened": "All non-matching values are listed",
 		"reporter": "Bill",
 		"reported": "2015-12-02T14:25:07.6625250"
-		"status": "Open",
-		"priority": "FixBeforeRelease"
+		"status": "open",
+		"priority": "beforerelease"
 		"version": "1",
 		"assignedTo": {
 			"type": "group",
