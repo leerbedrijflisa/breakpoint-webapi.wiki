@@ -1,7 +1,7 @@
 Projects GET single
 ====================
 
-`GET /projects/{organizationSlug}/{projectSlug}/{includeAllGroups?}/`
+`GET /projects/{organizationSlug}/{projectSlug}/`
 
 Response
 --------
