@@ -17,7 +17,7 @@ Field     			| Description															            | ???	   | Allowed values
 `version` 		    | The application version the bug can be reproduced on.                             | Required | text
 `assignedTo` 		| The group or person the bug report is assigned to.                                | Required | object
 `assignedTo.type` 	| The type of what / who the bug report is assigned to.                             | Required | text (group, person)
-`assignedTo.value`	| The name of either the group or person the bug report is assigned to.	            | Required | text (when assignedTo.type is group, developer, manager, tester. Else, a project member)
+`assignedTo.value`	| The name of either the group or person the bug report is assigned to.	            | Required | text (When assignedTo.type is group: developer, manager, tester. When assignedTo.type is person: an existing project members username)
 `platforms`   		| A list of all platforms the bug can be reproduced on.                             | Optional | text
 
 ###Example
