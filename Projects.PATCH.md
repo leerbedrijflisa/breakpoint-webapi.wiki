@@ -12,9 +12,10 @@ Request
 
 -------
 
-Field     			| Description															            							  | ???	     | Allowed values
-
---------------------|-----------------------------------------------------------------------------------------------------------------|----------|---------------
+Patchable field     			| Description | Allowed actions
+--------------------|-------------|------------------------------------------------------
+`currentVersion` 		    | The current version of the project.	| `replace`
+`members`					| The members of the project.			| `add` `remove`
 
 `action` 		   	| Patch action, either replace, add or remove                                      								  | Required | text
 
