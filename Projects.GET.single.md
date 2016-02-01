@@ -20,7 +20,7 @@ Field     			| Description
 ###Example
 ```JSON
 {
-	"slug": "web_site"
+	"slug": "web_site",
 	"name": "Web Site",
 	"organization": "contoso",
 	"currentVersion": "1",

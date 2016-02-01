@@ -8,7 +8,6 @@ Response
 
 Field     			| Description
 --------------------|----------------------------------------------------------------------------
-`number`            | The project number
 `slug`              | The project URL slug.
 `name` 		    	| The project title.
 `organization` 		| The organization the project belongs to.
@@ -22,8 +21,7 @@ Field     			| Description
 ```JSON
 [
 	{
-    	"number": "1"
-		"slug": "web_site"
+		"slug": "web_site",
 		"name": "Web Site",
 		"organization": "contoso",
 		"currentVersion": "1",
