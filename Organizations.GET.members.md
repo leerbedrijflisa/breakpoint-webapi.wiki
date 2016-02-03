@@ -6,9 +6,7 @@ Organizations GET members
 Response
 --------
 
-Field     		| Description
-----------------|----------------------------------------------------------------------------
-         	    | The usernames of all organization members.
+Array of usernames of all organization members.
 
 ###Example
 ```JSON
