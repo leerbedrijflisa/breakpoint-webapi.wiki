@@ -11,7 +11,6 @@ Field     		| Description
 `name` 		    | The name of the organization.
 `slug` 		    | The URL slug of the organization.
 `members` 		| A list of the organization members.
-`projects` 		| A list of the projects ran by the organization.
 
 ###Example
 ```JSON
@@ -22,9 +21,6 @@ Field     		| Description
 		"members": [
 			"bill"
 			"jake"
-		],
-		"projects": [
-			"web-site"
 		]
 	}
 ]
