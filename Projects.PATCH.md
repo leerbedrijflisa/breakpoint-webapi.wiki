@@ -28,17 +28,26 @@ Patchable field     			| Description | Allowed actions
 ###Example
 
 ```JSON
+[
+    {
 
-{
+        "action": "replace",
 
-	"action": "replace",
+        "field": "currentVersion",
 
-	"field": "title",
+        "value": "1.0.0-alpha-5"
 
-	"value": "Windows"
-
-}
-
+    },
+    {
+        "Action": "add",
+        "Field": "members",
+        "Value": {
+            "Role": "manager",
+            "Username": "henk",
+            "FullName": "Henk Henkerson"
+        }
+    }
+]
 ```
 
 
