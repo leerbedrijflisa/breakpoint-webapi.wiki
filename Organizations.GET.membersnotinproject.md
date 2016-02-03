@@ -5,10 +5,7 @@ Organizations GET members not in project
 
 Response
 --------
-
-Field     		| Description
-----------------|----------------------------------------------------------------------------
-         	    | The usernames of the users not yet added to the organization.
+Array of usernames of the users not yet added to the organization.
 
 ###Example
 ```JSON

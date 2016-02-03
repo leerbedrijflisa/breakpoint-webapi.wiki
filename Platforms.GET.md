@@ -6,9 +6,7 @@ Platforms GET
 Response
 --------
 
-Field     			| Description
---------------------|----------------------------------------------------------------------------
-                    | An array of platforms used by the organization in the past.
+An array of platforms used by the organization in the past.
 
 ###Example
 ```JSON
